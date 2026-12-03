@@ -53,7 +53,7 @@ Run `python3 scripts/ch57x.py detect` for what is actually plugged in.
 ## Install
 
 ```bash
-git clone https://github.com/<owner>/ch57x-macro-pad.git
+git clone https://github.com/rahlquist/ch57x-macro-pad.git
 cd ch57x-macro-pad
 
 sudo install -m 644 assets/50-usb-macrokeyboard.rules /etc/udev/rules.d/
