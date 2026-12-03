@@ -1,0 +1,21 @@
+# SIKAI CASE 3-key macro pad, USB 1189:8890, no knob -- validated on hardware.
+#
+# This pad has no physical layer switch and no knob. The layer written LAST
+# becomes the live one, so `active_layer: 1` is what makes layer 1 usable.
+layout: 3-0
+orientation: normal
+active_layer: 1
+
+layers:
+  # ---- layer 1 : everyday shortcuts (this is the live one) --------------
+  - buttons:
+      - ["ctrl-c", "ctrl-v", "ctrl-x"]
+
+  # ---- layer 2 : text macros --------------------------------------------
+  # 3-key boards only allow modifiers on the first step of a sequence.
+  - buttons:
+      - ["h,e,l,l,o", "win-r,c,m,d,enter", "ctrl-alt-del"]
+
+  # ---- layer 3 : media ---------------------------------------------------
+  - buttons:
+      - ["play", "prev", "next"]

@@ -1,0 +1,12 @@
+# CH57x macro pads (SIKAI CASE "MINI KeyBoard" and compatible) — unprivileged
+# access to the HID configuration channel. Install as:
+#   sudo cp 50-usb-macrokeyboard.rules /etc/udev/rules.d/
+#   sudo udevadm control --reload && sudo udevadm trigger
+# then unplug/replug the pad.
+
+SUBSYSTEM=="usb", ATTR{idVendor}=="1189", ATTR{idProduct}=="8840", TAG+="uaccess"
+SUBSYSTEM=="usb", ATTR{idVendor}=="1189", ATTR{idProduct}=="8842", TAG+="uaccess"
+SUBSYSTEM=="usb", ATTR{idVendor}=="1189", ATTR{idProduct}=="8850", TAG+="uaccess"
+SUBSYSTEM=="usb", ATTR{idVendor}=="1189", ATTR{idProduct}=="8890", TAG+="uaccess"
+SUBSYSTEM=="usb", ATTR{idVendor}=="514c", ATTR{idProduct}=="8851", TAG+="uaccess"
+SUBSYSTEM=="usb", ATTR{idVendor}=="514c", ATTR{idProduct}=="8850", TAG+="uaccess"

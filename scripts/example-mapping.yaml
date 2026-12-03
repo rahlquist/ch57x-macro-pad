@@ -1,0 +1,47 @@
+# CH57x macro pad configuration — example
+#
+# Action syntax is the same as kriomant/ch57x-keyboard-tool, so configs written
+# for that tool port over unchanged. See the skill's SKILL.md for the full table.
+
+# Keyboard model. One of: 15-3, 12-4, 12-3, 12-2, 9-2, 6-1, 4-0, 3-1, 3-0
+layout: 6-1
+
+# How you hold the pad. normal | upsidedown | clockwise | counterclockwise
+orientation: normal
+
+# Which layer is live after the upload. Pads with a physical layer switch ignore
+# this; the 8890 (ch57x-2) family has no switch and makes the last-written layer
+# live, so this controls it. Omit to leave the last layer (3) live.
+active_layer: 1
+
+# Optional: override geometry explicitly (rows x columns keys, knobs).
+# rows: 2
+# columns: 3
+# knobs: 1
+
+layers:
+  # ---- layer 1 : everyday shortcuts -------------------------------------
+  - led: {mode: backlight, color: cyan}        # 884x only; ignored on 8890
+    buttons:
+      - ["ctrl-c", "ctrl-v", "ctrl-x"]
+      - ["ctrl-z", "ctrl-shift-z", "ctrl-a"]
+    knobs:
+      - {ccw: volumedown, press: mute, cw: volumeup}
+
+  # ---- layer 2 : macros and sequences -----------------------------------
+  - buttons:
+      - ["h,e,l,l,o", "win-r,c,m,d,enter", "ctrl-alt-del"]
+      - ["f13", "f14", "f15"]
+    knobs:
+      - {ccw: wheeldown, press: click, cw: wheelup}
+
+  # ---- layer 3 : media --------------------------------------------------
+  - buttons:
+      - ["play", "prev", "next"]
+      - ["mute", "volumedown", "volumeup"]
+    knobs:
+      - {ccw: previous, press: play, cw: next}
+
+# Unbound keys: use null. Example of an empty layer:
+#   - buttons: [[null, null, null], [null, null, null]]
+#     knobs: [{ccw: null, press: null, cw: null}]
