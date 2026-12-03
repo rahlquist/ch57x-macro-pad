@@ -1,7 +1,7 @@
 ---
 name: ch57x-macro-pad
 description: Program SIKAI CASE CH57x USB macro pads on Linux.
-version: 1.6.0
+version: 1.7.0
 author: Hermes Agent
 license: MIT
 metadata:
